@@ -1,0 +1,63 @@
+{
+  "warning": "EXAMPLE DATA ONLY. These joint positions were invented as a fixed placeholder so the chunking pipeline can be tested. They were NOT extracted from the Oct 28, 2026 Avalanche vs Devils highlights, and no video was downloaded or watched to produce this file.",
+  "levy_total": 8.0,
+  "nexus_metrics": {
+    "deltas": 5,
+    "reconciliations": 2,
+    "isolations": 19
+  },
+  "chronicle_count": 4,
+  "frames": [
+    {
+      "t": 0.0,
+      "matchedWholeSystem": true,
+      "residual_vs_whole": 1.4210854715202004e-14,
+      "total_bone_length": 99.92788413823835,
+      "whole_total": 99.92788413823837,
+      "crossing_count": 0,
+      "isolated_chunks": [
+        "chunk-0-0",
+        "chunk-1-0",
+        "chunk-2-0",
+        "chunk-3-0",
+        "chunk-1-1",
+        "chunk-3-1",
+        "chunk-0-2",
+        "chunk-1-2",
+        "chunk-2-2",
+        "chunk-3-2"
+      ],
+      "movement": {
+        "has_prior": false,
+        "mean_joint_travel": 0.0,
+        "still": true
+      }
+    },
+    {
+      "t": 1.0,
+      "matchedWholeSystem": true,
+      "residual_vs_whole": 1.4210854715202004e-14,
+      "total_bone_length": 99.92788413823835,
+      "whole_total": 99.92788413823837,
+      "crossing_count": 2,
+      "isolated_chunks": [
+        "chunk-0-0",
+        "chunk-1-0",
+        "chunk-2-0",
+        "chunk-3-0",
+        "chunk-3-1",
+        "chunk-0-2",
+        "chunk-1-2",
+        "chunk-2-2",
+        "chunk-3-2"
+      ],
+      "movement": {
+        "has_prior": true,
+        "mean_joint_travel": 4.0,
+        "still": false,
+        "joint_comparisons": 32
+      }
+    }
+  ],
+  "svg": "/workspace/oroboro-skeletal/wireframe_preview.svg"
+}

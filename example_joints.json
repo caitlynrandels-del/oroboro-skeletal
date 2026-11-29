@@ -1,0 +1,138 @@
+{
+  "_warning": "EXAMPLE DATA ONLY. These joint positions were invented as a fixed placeholder so the chunking pipeline can be tested. They were NOT extracted from the Oct 28, 2026 Avalanche vs Devils highlights, and no video was downloaded or watched to produce this file.",
+  "intended_later_ingest": {
+    "title": "Devils vs. Avalanche, NHL Highlights, Oct 28, 2026",
+    "url": "https://www.youtube.com/watch?v=gzg8u8_kDbA",
+    "status": "not ingested — pose estimation and video ingest do not exist in the user's systems yet"
+  },
+  "experience_record": {
+    "source": "oroboro-os/oroboro lines 66-73",
+    "date": "2026-10-28",
+    "event": "Avalanche vs NK Devils",
+    "location": "Ball Arena",
+    "note": "Iron Flame night / arena light & crowd synchronization",
+    "attractor": "EXECUTION_LOOP",
+    "weight": 8,
+    "comment": "Copied from the oroboro-os record, including the existing 'NK Devils' wording. No game events or player identities are added here."
+  },
+  "space": {
+    "units": "abstract rink units (not measured from footage)",
+    "width": 200,
+    "length": 85,
+    "comment": "A rectangular domain used only to place the new chunk grid. Not a surveyed NHL rink model."
+  },
+  "bones": [
+    ["head", "neck"],
+    ["neck", "spine"],
+    ["spine", "hip"],
+    ["neck", "l_shoulder"],
+    ["neck", "r_shoulder"],
+    ["l_shoulder", "l_elbow"],
+    ["r_shoulder", "r_elbow"],
+    ["l_elbow", "l_wrist"],
+    ["r_elbow", "r_wrist"],
+    ["hip", "l_hip"],
+    ["hip", "r_hip"],
+    ["l_hip", "l_knee"],
+    ["r_hip", "r_knee"],
+    ["l_knee", "l_ankle"],
+    ["r_knee", "r_ankle"]
+  ],
+  "frames": [
+    {
+      "t": 0.0,
+      "skeletons": [
+        {
+          "id": "example-player-A",
+          "joints": {
+            "head": [40.0, 18.0, 30.0],
+            "neck": [40.0, 16.0, 30.0],
+            "spine": [40.0, 12.0, 30.0],
+            "hip": [40.0, 9.0, 30.0],
+            "l_shoulder": [36.0, 15.5, 30.0],
+            "r_shoulder": [44.0, 15.5, 30.0],
+            "l_elbow": [34.0, 12.5, 30.5],
+            "r_elbow": [46.0, 12.5, 29.5],
+            "l_wrist": [33.0, 10.0, 31.0],
+            "r_wrist": [47.0, 10.0, 29.0],
+            "l_hip": [38.0, 9.0, 30.0],
+            "r_hip": [42.0, 9.0, 30.0],
+            "l_knee": [37.5, 5.0, 30.2],
+            "r_knee": [42.5, 5.0, 29.8],
+            "l_ankle": [37.0, 1.0, 30.4],
+            "r_ankle": [43.0, 1.0, 29.6]
+          }
+        },
+        {
+          "id": "example-player-B",
+          "joints": {
+            "head": [120.0, 18.0, 55.0],
+            "neck": [120.0, 16.0, 55.0],
+            "spine": [120.0, 12.0, 55.0],
+            "hip": [120.0, 9.0, 55.0],
+            "l_shoulder": [116.0, 15.5, 55.0],
+            "r_shoulder": [124.0, 15.5, 55.0],
+            "l_elbow": [114.0, 12.5, 55.5],
+            "r_elbow": [126.0, 12.5, 54.5],
+            "l_wrist": [113.0, 10.0, 56.0],
+            "r_wrist": [127.0, 10.0, 54.0],
+            "l_hip": [118.0, 9.0, 55.0],
+            "r_hip": [122.0, 9.0, 55.0],
+            "l_knee": [117.5, 5.0, 55.2],
+            "r_knee": [122.5, 5.0, 54.8],
+            "l_ankle": [117.0, 1.0, 55.4],
+            "r_ankle": [123.0, 1.0, 54.6]
+          }
+        }
+      ]
+    },
+    {
+      "t": 1.0,
+      "comment": "Second example frame: player A translated +8 in x (still placeholder, not footage).",
+      "skeletons": [
+        {
+          "id": "example-player-A",
+          "joints": {
+            "head": [48.0, 18.0, 30.0],
+            "neck": [48.0, 16.0, 30.0],
+            "spine": [48.0, 12.0, 30.0],
+            "hip": [48.0, 9.0, 30.0],
+            "l_shoulder": [44.0, 15.5, 30.0],
+            "r_shoulder": [52.0, 15.5, 30.0],
+            "l_elbow": [42.0, 12.5, 30.5],
+            "r_elbow": [54.0, 12.5, 29.5],
+            "l_wrist": [41.0, 10.0, 31.0],
+            "r_wrist": [55.0, 10.0, 29.0],
+            "l_hip": [46.0, 9.0, 30.0],
+            "r_hip": [50.0, 9.0, 30.0],
+            "l_knee": [45.5, 5.0, 30.2],
+            "r_knee": [50.5, 5.0, 29.8],
+            "l_ankle": [45.0, 1.0, 30.4],
+            "r_ankle": [51.0, 1.0, 29.6]
+          }
+        },
+        {
+          "id": "example-player-B",
+          "joints": {
+            "head": [120.0, 18.0, 55.0],
+            "neck": [120.0, 16.0, 55.0],
+            "spine": [120.0, 12.0, 55.0],
+            "hip": [120.0, 9.0, 55.0],
+            "l_shoulder": [116.0, 15.5, 55.0],
+            "r_shoulder": [124.0, 15.5, 55.0],
+            "l_elbow": [114.0, 12.5, 55.5],
+            "r_elbow": [126.0, 12.5, 54.5],
+            "l_wrist": [113.0, 10.0, 56.0],
+            "r_wrist": [127.0, 10.0, 54.0],
+            "l_hip": [118.0, 9.0, 55.0],
+            "r_hip": [122.0, 9.0, 55.0],
+            "l_knee": [117.5, 5.0, 55.2],
+            "r_knee": [122.5, 5.0, 54.8],
+            "l_ankle": [117.0, 1.0, 55.4],
+            "r_ankle": [123.0, 1.0, 54.6]
+          }
+        }
+      ]
+    }
+  ]
+}
