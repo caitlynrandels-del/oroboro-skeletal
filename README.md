@@ -68,3 +68,8 @@ python3 test_tempo_mood.py
 `tempo_mood.py` measures BPM only from local files in `input/audio/` (none are there yet, so every song is `source=unmeasured`). A synthetic click-track test checks the estimator. Listening-mood is derived from titles and timing only, using her Oasis weights 0.30 / 0.25 / 0.25 / 0.20, and is labeled as such — not audio mood.
 
 The Spotify header says 64 songs; the file lists 73 timestamped plays. That discrepancy is reported, not guessed. Ren appears 6 times. *Untamed — Lindsey Stirling* is at 20:57:57 PDT, in time chunk 20:45–21:00.
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
