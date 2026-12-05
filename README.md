@@ -1,4 +1,4 @@
-# Oroboro skeletal chunking prototype
+# Oroboro skeletal chunking
 
 Small, tested pipeline that applies Caitlyn Randels' own Oroboro mechanisms to a **placeholder** player skeleton, drawn as a cyan wireframe inside a new chunk grid.
 
